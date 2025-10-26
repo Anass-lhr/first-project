@@ -1,0 +1,61 @@
+/*debut de barre du menu*/
+html{
+    background-color: whitesmoke;
+}
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    background-color: gray;
+    height: 80px;
+    margin: 10px;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px;
+}
+ul li a{
+    color: white;
+    letter-spacing: 0.1rem;
+}
+ul li a:hover{
+    color: gold;
+}
+.menu li{
+     float: left;
+     padding: 35px;
+}
+.menu li a{
+    text-decoration: none;
+}
+form{
+    padding: 35px;
+    text-align: right;
+}
+input[type="search"] {
+    font-size: 17px;
+}
+
+/*fin*/
+.name1 {
+    margin-left: 1%; 
+}
+.name div {
+    display: inline-block; 
+    margin-right: 10px; 
+}
+
+
+.name img:hover {
+    transform: scale(1.1);
+}
+
+button {
+    color: gray;
+    padding: 8px 22px;
+    border-radius: 6px;
+    background: beige;
+    cursor: pointer;
+}

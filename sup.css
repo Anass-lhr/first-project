@@ -1,0 +1,79 @@
+/* sign-up */
+body {
+    background-color: gray;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.login {
+    width: 360px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 3px;
+    background-color: beige;
+}
+
+h1 {
+    text-align: center;
+    margin: 0;
+    padding: 15px 0;
+}
+
+form {
+    width: 300px;
+    margin: auto;
+}
+
+form label {
+    display: block;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+form textarea {
+    display: block;
+    margin-top: 20px;
+    font-size: 18px;
+    width: 280px;
+    height: 80px;
+}
+
+form input[type="text"] {
+    width: calc(100% - 20px);
+    padding: 7px;
+    margin-bottom: 10px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    outline: none;
+}
+
+form input[type="email"] {
+    width: calc(100% - 20px);
+    padding: 7px;
+    margin-bottom: 10px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    outline: none;
+}
+
+form textarea {
+    width: calc(100% - 20px);
+    padding: 7px;
+    margin-bottom: 10px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    outline: none;
+}
+
+button {
+    width: calc(100% - 20px);
+    height: 35px;
+    margin-top: 20px;
+    border: none;
+    background-color: silver;
+    color: black;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
